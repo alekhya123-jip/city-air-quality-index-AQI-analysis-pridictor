@@ -13,7 +13,7 @@ st.set_page_config(
 st.title("🌍 City Air Quality Index (AQI) Dashboard")
 st.write("Explore air quality and pollution levels across Indian cities.")
 
-df = pd.read_csv("city_day_cleaned.csv")
+df = pd.read_csv("data/city_day_cleaned.csv")
 
 # Sidebar city filter
 cities = ["All Cities"] + sorted(df["City"].dropna().unique().tolist())
