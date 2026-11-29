@@ -1,3 +1,8 @@
+## Live AQI Dashboard
+
+Click below to explore the deployed dashboard:
+
+[Open City AQI Dashboard](https://city-air-quality-index-aqi-analysis-pridictor-6qwbhogpo4mmf3ij.streamlit.app/)
 # City Air Quality Index (AQI) Analysis and Predictor
 
 ## Project Description
